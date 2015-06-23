@@ -11,7 +11,7 @@ Cell H6 wrong, 2 pt deducted, [hint3];
 Total: 90 pt.
 ```
 * UI for import answer and assignment folder. 
- ** Answer template: set up the score for each cell by 
+ ```Answer template```: set up the score for each cell by 
  
 
 * 
