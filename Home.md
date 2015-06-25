@@ -20,5 +20,7 @@ Input Answer Template:_________________________________[Upload]
 Input Score Template:__________________________________[Upload]
 Input Assignment Folder:_______________________________[Upload]
 ```
+* Diff the chart: Will the charts be different if same values in cells are filled out? Do we need to check the chart?
 * Detect Plagiarism
+
 
