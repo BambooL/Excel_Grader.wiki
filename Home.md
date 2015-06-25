@@ -15,4 +15,10 @@ Cell H6 wrong, 2 pt deducted, [hint3];
 Total: 90 pt.
 ```
 * UI for import answer template and assignment folder. 
+```
+Input Answer Template:
+Input Score Template:
+Input Assignment Folder:
+```
 * Detect Plagiarism
+
