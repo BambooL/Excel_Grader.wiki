@@ -16,9 +16,9 @@ Total: 90 pt.
 ```
 * UI for import answer template and assignment folder. 
 ```
-Input Answer Template:
-Input Score Template:
-Input Assignment Folder:
+Input Answer Template:_________________________________[Upload]
+Input Score Template:__________________________________[Upload]
+Input Assignment Folder:_______________________________[Upload]
 ```
 * Detect Plagiarism
 
