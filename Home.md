@@ -22,8 +22,10 @@ Input Assignment Folder:_______________________________[Upload]
 ```
 #### Diff the chart: Will the charts be different if same values in cells are filled out? Do we need to check the chart?
 #### Detect Plagiarism
-1. Keep track of the author, edit time; 
+1. Keep track of the author, edit time
   1. Author doesn't match the file name
   2. Time is too short for completing the whole task
+2. Hiding unique content
+  1. Hide student id or the hashed version respectively in cell ZZ10000 and check whether it remains the same in each student's submission
 
 
