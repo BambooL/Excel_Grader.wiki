@@ -23,10 +23,7 @@ Input Assignment Folder:_______________________________[Upload]
 #### Diff the chart: Will the charts be different if same values in cells are filled out? Do we need to check the chart?
 #### Detect Plagiarism
 1. Keep track of the author, edit time; 
-* Author doesn't match the file name
-* Time is too short for completing the whole task
-1. First ordered list item
-2. Another item
-⋅⋅* Unordered sub-list. 
+⋅⋅⋅ Author doesn't match the file name
+⋅⋅⋅ Time is too short for completing the whole task
 
 
