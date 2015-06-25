@@ -22,5 +22,9 @@ Input Assignment Folder:_______________________________[Upload]
 ```
 * Diff the chart: Will the charts be different if same values in cells are filled out? Do we need to check the chart?
 * Detect Plagiarism
+⋅⋅* Keep track of the author, edit time; 
+⋅⋅⋅⋅* Author doesn't match the file name
+⋅⋅⋅⋅* Time is too short for completing the whole task
+⋅⋅* 
 
 
